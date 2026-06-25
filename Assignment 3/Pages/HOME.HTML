@@ -167,9 +167,22 @@
 
 alert("This Website is Made By Muhammad Shaheer Mirza Given By Sir Rizwan Bhatti")
 
-</Script>
+let userEmail;
+let userPassword;
 
-    // JavaScript code can be added here if needed
+while (true) {
+    userEmail = prompt("Enter your Email");
+    userPassword = prompt("Enter Your Password");
+
+    if (userEmail == "shaheermirza06@gmail.com" && userPassword == "shaheer") {
+        alert("Login Successfully");
+        break;
+    } else {
+        alert("Invalid Email or Password. Try Again!");
+    }
+}
+
+</Script>
 
 </html>
 
